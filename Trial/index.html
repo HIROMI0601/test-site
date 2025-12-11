@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <title>法人集客にフォーカスしたホームページ制作</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header class="header">
+      <div class="header__inner container">
+        <div class="header__logo">LOGO</div>
+
+        <!-- ハンバーガーボタン -->
+        <button
+          class="header__toggle"
+          type="button"
+          aria-label="メニューを開閉"
+          aria-expanded="false"
+          aria-controls="global-nav"
+        >
+          <span class="header__toggle-bar"></span>
+          <span class="header__toggle-bar"></span>
+          <span class="header__toggle-bar"></span>
+        </button>
+
+        <!-- グローバルナビ（PC用） -->
+        <nav class="header__nav" id="global-nav">
+          <ul class="header__nav-list">
+            <li class="header__nav-item">
+              <a href="#concept" class="header__nav-link">
+                CONCEPT<span class="header__nav-sub">コンセプト</span>
+              </a>
+            </li>
+            <li class="header__nav-item">
+              <a href="#service" class="header__nav-link">
+                SERVICE<span class="header__nav-sub">事業内容</span>
+              </a>
+            </li>
+            <li class="header__nav-item">
+              <a href="#works" class="header__nav-link">
+                WORKS<span class="header__nav-sub">制作実績</span>
+              </a>
+            </li>
+            <li class="header__nav-item">
+              <a href="#blog" class="header__nav-link">
+                BLOG<span class="header__nav-sub">ブログ</span>
+              </a>
+            </li>
+            <li class="header__nav-item">
+              <a href="#contact" class="header__nav-link">
+                CONTACT<span class="header__nav-sub">お問い合わせ</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+
+        <!-- 電話・問い合わせ -->
+        <div class="header__contact">
+          <div class="header__tel">
+            <span class="header__tel-number">03-1234-5678</span>
+            <span class="header__tel-time">平日10：00〜18：00</span>
+          </div>
+          <a href="#contact" class="header__contact-btn">お問い合わせ</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="fv">
+        <div class="fv__overlay"></div>
+        <div class="fv__inner container">
+          <div class="fv__copy">
+            <p class="fv__lead">法人集客にフォーカスした</p>
+            <h1 class="fv__title">ホームページ制作のご提案を。</h1>
+            <p class="fv__tagline">デザイン力×集客力で結果に繋げる</p>
+          </div>
+
+          <div class="fv__bottom">
+            <div class="fv__bottom-tel">
+              <span class="fv__bottom-tel-icon">☎</span>
+              <div class="fv__bottom-tel-body">
+                <span class="fv__bottom-tel-number">03-1234-5678</span>
+                <span class="fv__bottom-tel-time">平日10：00〜18：00</span>
+              </div>
+            </div>
+            <a href="#" class="btn btn--primary fv__bottom-btn">お問い合わせ</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="news">
+        <div class="news__inner container">
+          <div class="news__label">NEWS</div>
+          <div class="news__content">
+            <time class="news__date" datetime="2020-00-00">2020/00/00</time>
+            <a href="#" class="news__link">
+              タイトルテキストリンクタイトルテキストリンクタイトルテキストリンク
+            </a>
+          </div>
+        </div>
+      </section>
+      <!-- /fv -->
+
+      <!-- CONCEPT -->
+      <section class="concept" id="concept">
+        <div class="concept__inner container">
+          <div class="concept__side">
+            <span class="concept__label-vertical">CONCEPT</span>
+          </div>
+
+          <div class="concept__body">
+            <div class="concept__image-wrap">
+              <img
+                src="img/meeting_laptop.png"
+                alt="打ち合わせの様子"
+                class="concept__image"
+              />
+            </div>
+
+            <div class="concept__content">
+              <div class="concept__headline-box">
+                <p class="concept__headline-line">
+                  高クオリティのホームページを
+                </p>
+                <p class="concept__headline-line">お手頃価格でご提供</p>
+              </div>
+
+              <div class="concept__price">
+                <p class="concept__price-label">平均受注単価：</p>
+                <p class="concept__price-main">
+                  <span class="concept__price-number">45〜65</span>
+                  <span class="concept__price-unit">万円</span>
+                </p>
+              </div>
+
+              <p class="concept__text">
+                弊社は少数精鋭で制作を進めていくため、大手の制作会社と変わらない高クオリティな
+                ホームページを低コストで制作できます。デザインからコーディング・開発まで基本的に
+                全ての工程を自社内で行うため、無駄な中間コストがかかりません。またデザインが良いだけでなく、
+                集客に繋がるようなご提案をいたします。
+              </p>
+
+              <a href="#" class="btn btn--outline concept__btn"> 詳しく見る </a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- /CONCEPT -->
+      <!-- /CONCEPT -->
+
+      <!-- FEATURE -->
+      <section class="feature" id="feature">
+        <div class="feature__bg"></div>
+
+        <div class="feature__inner container">
+          <!-- 左側イントロ -->
+          <div class="feature__intro">
+            <p class="feature__intro-label">他の制作会社様との違い</p>
+            <h2 class="feature__intro-title">LOGOの3つの特徴</h2>
+            <p class="feature__intro-text">
+              集客に特化したクオリティの高いデザインを、安価な制作費用でご提供します。
+            </p>
+          </div>
+
+          <!-- 右側 3つの特徴 -->
+          <div class="feature__list">
+            <article class="feature-item feature-item--01">
+              <h3 class="feature-item__title">集客を最優先</h3>
+              <p class="feature-item__text">
+                特徴についての文章特徴についての文章特徴についての文章特徴についての文章特徴についての文章。
+              </p>
+            </article>
+
+            <article class="feature-item feature-item--02">
+              <h3 class="feature-item__title">安価な制作費用</h3>
+              <p class="feature-item__text">
+                特徴についての文章特徴についての文章特徴についての文章特徴についての文章特徴についての文章。
+              </p>
+            </article>
+
+            <article class="feature-item feature-item--03">
+              <h3 class="feature-item__title">戦略的なデザイン</h3>
+              <p class="feature-item__text">
+                特徴についての文章特徴についての文章特徴についての文章特徴についての文章特徴についての文章。
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+      <!-- /FEATURE -->
+      <!-- /FEATURE -->
+
+      <!-- SERVICE -->
+      <section class="service" id="service">
+        <div class="service__inner container">
+          <!-- 左：見出しブロック -->
+          <div class="service__header">
+            <h2 class="service__title">WEB集客をトータルサポート</h2>
+            <p class="service__lead">
+              デザインからコーディング・開発まで基本的に全ての工程を自社内で行うため、無駄な中間コストがかかりません。
+              またデザインが良いだけでなく、集客に繋がるようなご提案をいたします。
+            </p>
+          </div>
+
+          <!-- 右：縦SERVICE -->
+          <div class="service__side">
+            <span class="service__label-vertical">SERVICE</span>
+          </div>
+        </div>
+
+        <div class="service__cards container">
+          <!-- card 1 -->
+          <article class="service-card">
+            <div class="service-card__image-wrap">
+              <img
+                src="img/meeting.png"
+                alt="ホームページ制作事業"
+                class="service-card__image"
+              />
+              <div class="service-card__tag">ホームページ制作事業</div>
+              <span class="service-card__subtag">WEB SITE DESIGN</span>
+            </div>
+            <p class="service-card__text">
+              事業内容についての文章事業内容についての文章事業内容についての文章事業内容についての文章事業内容についての文章。
+            </p>
+            <a href="#" class="btn btn--outline service-card__btn"
+              >詳しく見る</a
+            >
+          </article>
+
+          <!-- card 2 -->
+          <article class="service-card">
+            <div class="service-card__image-wrap">
+              <img
+                src="img/woman.png"
+                alt="SEO対策事業"
+                class="service-card__image"
+              />
+              <div class="service-card__tag">SEO対策事業</div>
+              <span class="service-card__subtag">SEARCH ENGINE MARKETING</span>
+            </div>
+            <p class="service-card__text">
+              事業内容についての文章事業内容についての文章事業内容についての文章事業内容についての文章事業内容についての文章。
+            </p>
+            <a href="#" class="btn btn--outline service-card__btn"
+              >詳しく見る</a
+            >
+          </article>
+
+          <!-- card 3 -->
+          <article class="service-card">
+            <div class="service-card__image-wrap">
+              <img
+                src="img/men_shakehand.png"
+                alt="WEB運用事業"
+                class="service-card__image"
+              />
+              <div class="service-card__tag">WEB運用事業</div>
+              <span class="service-card__subtag">WEB OPERATION</span>
+            </div>
+            <p class="service-card__text">
+              事業内容についての文章事業内容についての文章事業内容についての文章事業内容についての文章事業内容についての文章。
+            </p>
+            <a href="#" class="btn btn--outline service-card__btn"
+              >詳しく見る</a
+            >
+          </article>
+        </div>
+      </section>
+      <!-- /SERVICE -->
+      <!-- /SERVICE -->
+
+      <!-- WORKS -->
+      <section class="works" id="works">
+        <div class="works__inner container">
+          <!-- 左側の縦WORK -->
+          <div class="works__side">
+            <span class="works__label-vertical">WORK</span>
+          </div>
+
+          <!-- 右側メイン -->
+          <div class="works__main">
+            <div class="works__header">
+              <h2 class="works__title">WEB集客をトータルサポート</h2>
+              <p class="works__lead">
+                BtoBのコーポレートサイトを中心に様々なWEBサイトの制作実績がございます。
+                集客に繋がるデザインで御社の売上UPに貢献する提案をします。
+              </p>
+
+              <div class="works__nav">
+                <button
+                  class="works__nav-btn works__nav-btn--prev"
+                  type="button"
+                  aria-label="前へ"
+                >
+                  &larr;
+                </button>
+                <button
+                  class="works__nav-btn works__nav-btn--next"
+                  type="button"
+                  aria-label="次へ"
+                >
+                  &rarr;
+                </button>
+              </div>
+            </div>
+
+            <!-- デバイスイメージ部分 -->
+            <div class="works__devices">
+              <div class="works__device works__device--left">
+                <img src="img/device blue.png" alt="制作実績サイト左" />
+              </div>
+              <div class="works__device works__device--center">
+                <img src="img/device_white.png" alt="制作実績サイト中央" />
+              </div>
+              <div class="works__device works__device--right">
+                <img src="img/colorful devic.png" alt="制作実績サイト右" />
+              </div>
+            </div>
+
+            <!-- テキスト＆ボタン -->
+            <div class="works__content">
+              <h3 class="works__project-title">下倉架空税理士事務所 様</h3>
+              <p class="works__project-text">
+                こちらにある架空税理士事務所のコーポレートサイト。クライアントの要望とそれに対しての
+                対応やポイントなどに関する文章が入ります。クライアントの要望とそれに対しての対応や
+                ポイントなどに関する文章が入ります。クライアントの要望とそれに対しての対応や
+                ポイントなどに関する文章が入ります。
+              </p>
+
+              <div class="works__buttons">
+                <a href="#" class="btn btn--outline works__btn">詳しく見る</a>
+                <a
+                  href="#"
+                  class="btn btn--secondary works__btn works__btn--secondary"
+                >
+                  デザインから別の事例を探す
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- /WORKS -->
+      <!-- /WORKS -->
+
+      <!-- BLOG -->
+      <section class="blog" id="blog">
+        <div class="blog__bg"></div>
+
+        <div class="blog__inner container">
+          <!-- 白いパネル部分 -->
+          <div class="blog__panel">
+            <div class="blog__header">
+              <h2 class="blog__title">BLOG</h2>
+            </div>
+
+            <div class="blog__list">
+              <article class="blog-item">
+                <time class="blog-item__date" datetime="2020-00-00"
+                  >2020/00/00</time
+                >
+                <a href="#" class="blog-item__link">
+                  タイトルテキストリンクタイトルテキストリンクタイトルテキストリンク
+                </a>
+              </article>
+
+              <article class="blog-item">
+                <time class="blog-item__date" datetime="2020-00-00"
+                  >2020/00/00</time
+                >
+                <a href="#" class="blog-item__link">
+                  タイトルテキストリンクタイトルテキストリンクタイトルテキストリンク
+                </a>
+              </article>
+
+              <article class="blog-item">
+                <time class="blog-item__date" datetime="2020-00-00"
+                  >2020/00/00</time
+                >
+                <a href="#" class="blog-item__link">
+                  タイトルテキストリンクタイトルテキストリンクタイトルテキストリンク
+                </a>
+              </article>
+
+              <article class="blog-item">
+                <time class="blog-item__date" datetime="2020-00-00"
+                  >2020/00/00</time
+                >
+                <a href="#" class="blog-item__link">
+                  タイトルテキストリンクタイトルテキストリンクタイトルテキストリンク
+                </a>
+              </article>
+            </div>
+          </div>
+
+          <!-- 右側の縦BLOG -->
+          <div class="blog__side">
+            <span class="blog__label-vertical">BLOG</span>
+          </div>
+        </div>
+      </section>
+      <!-- /BLOG -->
+
+      <!-- CONTACT CTA -->
+      <section class="contact-cta" id="contact">
+        <div class="contact-cta__overlay"></div>
+        <div class="contact-cta__inner container">
+          <p class="contact-cta__lead">
+            お気軽にお問い合わせください！<br />
+            サクッと概算見積書を作成します
+          </p>
+
+          <div class="contact-cta__info">
+            <div class="contact-cta__tel">
+              <span class="contact-cta__tel-icon">☎</span>
+              <div class="contact-cta__tel-body">
+                <span class="contact-cta__tel-number">03-1234-5678</span>
+                <span class="contact-cta__tel-time">平日10：00〜18：00</span>
+              </div>
+            </div>
+
+            <a href="#" class="btn btn--primary contact-cta__btn"
+              >お問い合わせ</a
+            >
+          </div>
+        </div>
+      </section>
+      <!-- /CONTACT CTA -->
+
+      <!-- FOOTER -->
+      <footer class="footer">
+        <div class="footer__inner container">
+          <div class="footer__logo">LOGO</div>
+          <p class="footer__address">
+            〒123-456　東京都架空区架空1-1-1　KAKUビル2F
+          </p>
+          <p class="footer__copy">© Copyright LOGO All rights reserved.</p>
+        </div>
+      </footer>
+      <!-- /FOOTER -->
+    </main>
+    <script>
+      (function () {
+        const header = document.querySelector(".header");
+        const toggle = document.querySelector(".header__toggle");
+        const nav = document.querySelector(".header__nav");
+
+        if (!header || !toggle || !nav) return;
+
+        // ハンバーガークリックで開閉
+        toggle.addEventListener("click", function () {
+          const isOpen = header.classList.toggle("header--open");
+          toggle.setAttribute("aria-expanded", isOpen ? "true" : "false");
+        });
+
+        // ナビ内のリンクをクリックしたらメニューを閉じる
+        nav.addEventListener("click", function (event) {
+          const link = event.target.closest("a");
+          if (!link) return;
+
+          header.classList.remove("header--open");
+          toggle.setAttribute("aria-expanded", "false");
+        });
+      })();
+    </script>
+  </body>
+</html>
